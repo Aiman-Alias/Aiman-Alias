@@ -1,4 +1,5 @@
 # Hi there! 👋
+![Header](./github-header-banner.png)
 I'm Aiman Alias, a Software Engineering student at the University of Malaya.
 
 ##  About Me
