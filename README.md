@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there! 👋
+I'm Aiman Alias, a Software Engineering student at the University of Malaya.
 
-<!--
-**Aiman-Alias/Aiman-Alias** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##  About Me
+I'm passionate about creating practical and fun software — from web apps to simple games.  
+I enjoy problem-solving, learning new frameworks, and working on projects that make a positive impact.
 
-Here are some ideas to get you started:
+##  Currently Learning
+- Full-stack web development (MERN)
+- Version control using Git & GitHub
+- Game development with Unity Engine
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Course Expectation
+I hope to learn how to maintain, evolve, and improve software projects collaboratively through version control systems like GitHub.
+
+## 🎮 Fun Fact
+When I’m not coding, I love experimenting with indie game design ideas and playing strategy games.
+
+
